@@ -52,7 +52,7 @@ For debugging purpose follow one of the other methods mentioned on the [project 
 If you like this addon and want to encourage me to improve the project or keep it
 regularly updated, you can:
 
-- Become a fan and add a positive rating on the [Pling page][pling];
+- Become a fan and add a positive rating on the [OpenDesktop page][opendesktop];
 - Star it here on the [GitHub page][github];
 - Report bugs or malfunctions or even ask for new features, just opening an issue
   on the [GitHub issues][issues] page;
@@ -61,14 +61,14 @@ regularly updated, you can:
 And also:
 
 - Try other service menus from my collection:
-    https://www.pling.com/c/2286451;
+    https://www.opendesktop.org/c/2286451;
 - Lend your support to the cause:
     https://github.com/sponsors/fabiomux
 
 [download]: https://freeaptitude.altervista.org/downloads/open-konsole-here.html "Open Konsole Here download page on FreeAptitude"
 [changelog]: https://freeaptitude.altervista.org/downloads/open-konsole-here.html#changelog "Open Konsole Here changelog on FreeAptitude"
 [installation]: https://freeaptitude.altervista.org/downloads/open-konsole-here.html#installation "Open Konsole Here installation on FreeAptitude"
-[pling]: https://pling.com/p/1669615/ "Open Konsole Here page on Pling"
+[opendesktop]: https://opendesktop.org/p/1669615/ "Open Konsole Here page on OpenDesktop"
 [github]: https://github.com/fabiomux/kde-servicemenus "KDE ServiceMenus page on GitHub"
 [issues]: https://github.com/fabiomux/kde-servicemenus/issues "KDE ServiceMenus issues page on GitHub"
 [locale]: https://github.com/fabiomux/kde-servicemenus/blob/main/open_konsole_here/locale/en.yaml "English localization file to use as template"
