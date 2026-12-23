@@ -4,8 +4,7 @@
   :submenu: Compose with Thunderbird
 :common:
   comma_error: The file contains one or more comma characters
-  comma_error_details: Files with a comma character can't be included because of a bug in the Thunderbird
-    command.\n\nRename the file or attach it manually!
+  comma_error_details: Files with a comma character can't be included because of a bug in the Thunderbird command.\n\nRename the file or attach it manually!
   email: Email
   subject: Subject
   topic: Email topic

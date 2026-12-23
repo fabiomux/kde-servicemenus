@@ -4,8 +4,7 @@
   :submenu: Componi con Betterbird
 :common:
   comma_error: Il file contiene una o più virgole
-  comma_error_details: I file con una virgola non possono essere inclusi a causa di un bug nel comando di
-    Betterbird.\n\nRinomina il file o allegalo manualmente!
+  comma_error_details: I file con una virgola non possono essere inclusi a causa di un bug nel comando di Betterbird.\n\nRinomina il file o allegalo manualmente!
   email: e-mail
   subject: Soggetto
   topic: Argomento dell'e-mail
