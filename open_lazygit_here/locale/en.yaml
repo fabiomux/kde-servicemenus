@@ -1,0 +1,25 @@
+---
+:service_menu: open_lazygit_here
+:entry:
+  :submenu: Open Lazygit Here
+:common:
+  not_a_git_folder: This is not a Git folder
+:actions:
+  lg_in_y_new_session:
+    :name: In Yakuake - New Session
+    title: Open Lazygit Here - New Session
+  lg_in_y_current_session:
+    :name: In Yakuake - Current Session
+    title: Open Lazygit Here - Current Session
+  lg_in_k_last_inst_current_sess:
+    :name: In Konsole - Last Instance, Current Session
+    title: Open Lazygit Here - Last Instance, Current Session
+  lg_in_k_last_inst_new_sess:
+    :name: In Konsole - Last Instance, New Session
+    title: Open Lazygit Here - Last Instance, New Session
+  lg_in_k_first_inst_current_sess:
+    :name: In Konsole - First Instance, Current Session
+    title: Open Lazygit Here - First Instance, Current Session
+  lg_in_k_first_inst_new_sess:
+    :name: In Konsole - First Instance, New Session
+    title: Open Lazygit Here - First Instance, New Session

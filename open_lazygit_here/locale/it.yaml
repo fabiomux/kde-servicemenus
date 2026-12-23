@@ -1,0 +1,25 @@
+---
+:service_menu: open_lazygit_here
+:entry:
+  :submenu: Apri Lazygit qui
+:common:
+  not_a_git_folder: Questa non è una cartella Git
+:actions:
+  lg_in_y_new_session:
+    :name: In Yakuake - Nuova sessione
+    title: Apri Lazygit qui - Nuova sessione
+  lg_in_y_current_session:
+    :name: In Yakuake - Sessione corrente
+    title: Apri Lazygit qui - Sessione corrente
+  lg_in_k_last_inst_current_sess:
+    :name: Nella console - Ultima istanza, sessione corrente
+    title: Apri Lazygit qui - Ultima istanza, sessione corrente
+  lg_in_k_last_inst_new_sess:
+    :name: Nella console - Ultima istanza, nuova sessione
+    title: Apri Lazygit qui - Ultima istanza, nuova sessione
+  lg_in_k_first_inst_current_sess:
+    :name: Nella console - Prima istanza, sessione corrente
+    title: Apri Lazygit qui - Prima istanza, sessione corrente
+  lg_in_k_first_inst_new_sess:
+    :name: Nella console - Prima istanza, nuova sessione
+    title: Apri Lazygit qui - Prima istanza, nuova sessione
